@@ -5,7 +5,7 @@
 </div>
 
 # 💫 About Me:
-🔭 I’m currently working on an interactive open-world web portfolio modeled after my neighborhood park in Salt Lake, Kolkata<br>👯 I’m looking to collaborate on AI-powered web apps, disaster early-warning systems, and hackathons<br>🤝 I’m looking for help with interactive web game mechanics and scaling full-stack prototypes<br>🌱 I’m currently learning Data Structures & Algorithms, Linear Algebra, and Python for Data Science<br>💬 Ask me about Python, HTML/CSS/JS, Google Apps Script, terminal AI workflows, or Chess<br>⚡ Fun fact: I hold a 1st Dan Black Belt in Shotokan Karate and balance coding with strength training and endurance runs
+🔭 I’m currently working on an interactive open-world web portfolio modeled after my neighborhood park in Salt Lake, Kolkata<br>👯 I’m looking to collaborate on AI-powered web apps, disaster early-warning systems, and hackathons<br>🤝 I’m looking for help with interactive web game mechanics and scaling full-stack prototypes<br>🌱 I’m currently learning Data Structures & Algorithms, Linear Algebra, and Python for Data Science<br>💬 Ask me about Python, HTML/CSS/JS, Google Apps Script, terminal AI workflows, or Chess<br>⚡ Fun fact: I hold a 1st Dan Black Belt in Shotokan Karate, balance coding with strength training and endurance runs, and play chess on Chess.com as [Tatai190707](https://www.chess.com/member/Tatai190707) (Rapid ~1580, 98th percentile)
 
 
 ## 🌐 Socials:
