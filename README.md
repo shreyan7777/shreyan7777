@@ -1,3 +1,9 @@
+<div align="center">
+  <a href="https://github.com/shreyan7777">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=SYSTEM+ONLINE+%E2%97%88+SHREYAN+CHOWDHURY;CSE+(AI+%26+DS)+%40+MSIT+%7C+KOLKATA%2C+INDIA;BUILDING+AI-POWERED+WEB+APPS+%26+INTERACTIVE+WEB+WORLDS;PYTHON+%E2%80%A2+WEB+DEV+%E2%80%A2+DATA+SCIENCE+%E2%80%A2+KARATE+1ST+DAN" alt="Typing SVG Banner" />
+  </a>
+</div>
+
 # 💫 About Me:
 🔭 I’m currently working on an interactive open-world web portfolio modeled after my neighborhood park in Salt Lake, Kolkata<br>👯 I’m looking to collaborate on AI-powered web apps, disaster early-warning systems, and hackathons<br>🤝 I’m looking for help with interactive web game mechanics and scaling full-stack prototypes<br>🌱 I’m currently learning Data Structures & Algorithms, Linear Algebra, and Python for Data Science<br>💬 Ask me about Python, HTML/CSS/JS, Google Apps Script, terminal AI workflows, or Chess<br>⚡ Fun fact: I hold a 1st Dan Black Belt in Shotokan Karate and balance coding with strength training and endurance runs
 
